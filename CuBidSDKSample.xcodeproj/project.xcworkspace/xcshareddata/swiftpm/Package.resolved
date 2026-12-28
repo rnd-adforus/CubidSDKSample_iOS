@@ -1,5 +1,5 @@
 {
-  "originHash" : "fd41ffebdadf2207b56e7894bc671dd124275c77a4ac3fb1cd837ae897d2bdce",
+  "originHash" : "ee211c73e1594dfb50e6483936564d3fb7b5d10947be137f7789b58d00d698c8",
   "pins" : [
     {
       "identity" : "adsglobalpackage",
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/rnd-adforus/cubid-ios-sdk-spm",
       "state" : {
-        "revision" : "73f5258f21fee31ef5c0bfa2789084e736c516f5",
-        "version" : "1.5.0"
+        "revision" : "0eb078759dce583dacfa28e9f829b847632e2bc7",
+        "version" : "1.5.1"
       }
     },
     {
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/rnd-adforus/cubid-mediation-cubex-ios-sdk-spm",
       "state" : {
-        "revision" : "c683486a413adf2ec481ca17c1bbe2b1a1707852",
-        "version" : "1.3.0"
+        "revision" : "04ba88a728ef99e8f03614a92a3a32b74a31d830",
+        "version" : "1.3.1"
       }
     },
     {
@@ -67,7 +67,7 @@
     {
       "identity" : "cubid-mediation-pangle-ios-sdk-spm",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/rnd-adforus/cubid-mediation-pangle-ios-sdk-spm",
+      "location" : "https://github.com/rnd-adforus/cubid-mediation-pangle-ios-sdk-spm.git",
       "state" : {
         "revision" : "b31986f90d45a7ad035b812898b1dcbe0106377d",
         "version" : "1.7.1"
